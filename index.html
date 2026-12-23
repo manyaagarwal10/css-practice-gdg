@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Manya Agarwal</h1>
+        <p>Computer Science Student | Exploring Technology and Development</p>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section id="about">
+            <h2>About Me</h2>
+            <p>
+                Hello! I am Manya Agarwal, a Computer Science student at LNMIIT interested in
+                programming and problem-solving, learning new skills and exploring different domains.
+            </p>
+            <p>A random photo </p>
+            <img src="nyc3.png" alt="A random photo" width="200">
+            
+        </section>
+        <section id="skills">
+            <h2>My Skills</h2>
+            <h3>Technical Skills</h3>
+            <ul>
+                <li>C Programming</li>
+                <li>HTML</li>
+                <li>Git and GitHub</li>
+                <li>Problem Solving</li>
+            </ul>
+            <h3>My Goals This Semester</h3>
+            <ol>
+                <li>Improve my programming skills.</li>
+                <li>Learn web development.</li>
+                <li>explore different domains of technology.</li>
+                <li>Get decent grades</li>
+            </ol>
+        </section>
+        <section>
+            <h2>Find Me Online</h2>
+            <p>
+                Visit my
+                <a href="https://github.com/manyaagarwal10" target="_blank" rel="noopener noreferrer">
+                    GitHub Profile
+                </a>
+            </p>
+        </section>
+        <section id="timetable">
+            <h2>My Timetable</h2>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Day</th>
+                        <th>Subject</th>
+                        <th>Time</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Monday</td>
+                        <td>PPS</td>
+                        <td>2:00 PM - 3:00 PM</td>
+                    </tr>
+                    <tr>
+                        <td>Wednesday</td>
+                        <td>BE</td>
+                        <td>3:00 PM - 4:00 PM</td>
+                    </tr>
+                    <tr>
+                        <td>Friday</td>
+                        <td>Physics</td>
+                        <td>5:00 PM - 6:00 PM</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <form>
+                <!-- Name -->
+                <label for="name">Your Name:</label>
+                <input type="text" id="name" name="name" required>
+                <br>
+                <!-- Email -->
+                <label for="email">Your Email:</label>
+                <input type="email" id="email" name="email" required>
+                <br>
+                <!-- Reason for Contacting -->
+                <label for="reason">Reason for contacting:</label>
+                <select id="reason" name="reason" required>
+                    <option value="">Select a reason</option>
+                    <option value="query">General Query</option>
+                    <option value="collaboration">Collaboration</option>
+                    <option value="feedback">Feedback</option>
+                    <option value="other">Other</option>
+                </select>
+
+                <br>
+
+                <!-- Radio Buttons -->
+                <p>How would you prefer to be contacted?</p>
+
+                <input type="radio" id="email" name="contact-method" value="email">
+                <label for="email">Email</label>
+
+                <input type="radio" id="phone" name="contact-method" value="phone">
+                <label for="phone">Phone</label>
+                <br>
+
+                <!-- Message -->
+                <label for="message">Your Message:</label>
+                <br>
+                <textarea id="message" name="message" rows="5" cols="30" required minlength="10"></textarea>
+
+                <br>
+
+                <!-- Submit Button -->
+                <button type="submit">Submit</button>
+
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; By Manya Agarwal.</p>
+    </footer>
+    
+</body>
+
+</html>

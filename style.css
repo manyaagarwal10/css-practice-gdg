@@ -1,0 +1,169 @@
+/* body {
+    font-family: Georgia, 'Times New Roman', serif;
+    background-color: lavender;
+    color: black;
+    line-height: 1.6;
+}
+h1 {
+    color: red;
+    font-size: 30px;
+    font-weight: 600;
+}
+p{
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+header, section {
+    padding: 5px;
+    margin: 5px;
+    border: 1px solid rgb(88, 88, 88);
+    border-radius: 4px;
+}
+main{
+    width: 80%;
+    max-width: 500px;
+    margin:auto;
+} */
+
+
+/* General Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: lavender;
+    color: black;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+header {
+    background-color: #263859;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: #18243c;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight:bold;
+}
+
+nav a:hover {
+    color: #a9c7ff;
+}
+nav a:active{
+    color: #62d02f;
+}
+nav a:visited{
+    color: #c77f7f;
+}
+
+/* Main Sections */
+section {
+    background-color: white;
+    margin: 25px auto;
+    padding: 25px;
+    width: 80%;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgb(0, 0, 0);
+}
+
+h2 {
+    color: #263859;
+    border-bottom: 2px solid #dce4f2;
+    padding-bottom: 5px;
+}
+
+h3 {
+    color: #40577c;
+}
+
+/* Skills */
+ul, ol {
+    line-height: 1.5;
+}
+
+/* Links */
+a {
+    color: #315b96;
+}
+
+a:hover {
+    color: #17233b;
+}
+a:visited{
+    color: #a9aee7;
+}
+
+/* Timetable */
+table {
+    width: 100%;
+    border-collapse:collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #263859;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #eceff3;
+}
+
+/* Contact Form */
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+input[type="radio"] {
+    width: auto;
+    cursor: pointer;
+}
+
+input[type="submit"] {
+    background-color: #263859;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+input[type="submit"]:hover {
+    background-color: #40577c;
+}
+
+/* Footer */
+footer {
+    background-color: #17233b;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 30px;
+}
