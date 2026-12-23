@@ -29,8 +29,11 @@ main{
 /* General Styling */
 body {
     font-family: Arial, sans-serif;
-    background-color: lavender;
-    color: black;
+    background-color: #f4f6f9;
+    color: #333;
+    font-size: 1rem;
+    line-height: 1.6;
+    letter-spacing: 0.2px;
     margin: 0;
     padding: 0;
 }
@@ -74,21 +77,31 @@ nav a:visited{
 /* Main Sections */
 section {
     background-color: white;
-    margin: 25px auto;
-    padding: 25px;
     width: 80%;
+    max-width: 60rem;
+    margin: 1.5rem auto;
+    padding: 1.5rem;
+    border: 1px solid #e0e5ed;
     border-radius: 10px;
-    box-shadow: 0 2px 5px rgb(0, 0, 0);
+    box-shadow: 0 2px 8px rgb(0, 0, 0);
+}
+
+h1 {
+    font-size: 2rem;
+    font-weight: bold;
 }
 
 h2 {
     color: #263859;
+    font-size: 1.5rem;
+    font-weight: bold;
     border-bottom: 2px solid #dce4f2;
-    padding-bottom: 5px;
+    padding-bottom: 0.6rem;
 }
 
 h3 {
     color: #40577c;
+    font-size: 1.2rem;
 }
 
 /* Skills */
@@ -138,7 +151,11 @@ input, select, textarea {
     margin-bottom: 15px;
     border: 1px solid #ccc;
     border-radius: 5px;
+    *,
+    *::before,
+    *::after {
     box-sizing: border-box;
+}
 }
 
 input[type="radio"] {
