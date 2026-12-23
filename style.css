@@ -1,36 +1,26 @@
-/* body {
-    font-family: Georgia, 'Times New Roman', serif;
-    background-color: lavender;
-    color: black;
-    line-height: 1.6;
+/* CSS Variables */
+:root {
+    --color-primary: #263859;
+    --color-secondary: #40577c;
+    --color-background: #f4f6f9;
+    --color-white: #ffffff;
+    --color-text: #333333;
+    --color-border: #dce4f2;
+
+    --spacing-small: 10px;
+    --spacing-medium: 20px;
+    --spacing-large: 30px;
+
+    --radius-card: 10px;
+    --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.08);
 }
-h1 {
-    color: red;
-    font-size: 30px;
-    font-weight: 600;
-}
-p{
-    font-size: 17px;
-    margin-bottom: 10px;
-}
-header, section {
-    padding: 5px;
-    margin: 5px;
-    border: 1px solid rgb(88, 88, 88);
-    border-radius: 4px;
-}
-main{
-    width: 80%;
-    max-width: 500px;
-    margin:auto;
-} */
 
 
 /* General Styling */
 body {
     font-family: Arial, sans-serif;
-    background-color: #f4f6f9;
-    color: #333;
+    background-color: var(--color-background);
+    color: var(--color-text);
     font-size: 1rem;
     line-height: 1.6;
     letter-spacing: 0.2px;
@@ -40,7 +30,7 @@ body {
 
 /* Header */
 header {
-    background-color: #263859;
+    background: linear-gradient(to right, #263859, #40577c);
     color: white;
     text-align: center;
     padding: 30px;
@@ -76,14 +66,14 @@ nav a:visited{
 
 /* Main Sections */
 section {
-    background-color: white;
+    background-color: var(--color-white);
     width: 80%;
     max-width: 60rem;
     margin: 1.5rem auto;
     padding: 1.5rem;
-    border: 1px solid #e0e5ed;
-    border-radius: 10px;
-    box-shadow: 0 2px 8px rgb(0, 0, 0);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-card);
 }
 
 h1 {
@@ -92,7 +82,7 @@ h1 {
 }
 
 h2 {
-    color: #263859;
+    color: var(--color-primary);
     font-size: 1.5rem;
     font-weight: bold;
     border-bottom: 2px solid #dce4f2;
