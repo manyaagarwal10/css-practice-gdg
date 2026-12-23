@@ -167,3 +167,59 @@ footer {
     padding: 18px;
     margin-top: 30px;
 }
+
+/* Additional CSS Selectors */
+
+/* Universal Selector */
+* {
+    box-sizing: border-box;
+}
+
+/* Class Selector */
+.highlight {
+    color: #315b96;
+    font-weight: bold;
+}
+
+/* ID Selector */
+#about {
+    line-height: 1.8;
+}
+
+/* Descendant Selector */
+section p {
+    color: #444;
+}
+
+/* Child Selector */
+section > h2 {
+    letter-spacing: 1px;
+}
+
+/* Attribute Selector */
+input[type="email"] {
+    background-color: #f4f6f9;
+}
+
+/* Pseudo Classes */
+section:first-child {
+    margin-top: 20px;
+}
+
+section:last-child {
+    margin-bottom: 20px;
+}
+
+input:focus-visible {
+    outline: 2px solid #315b96;
+}
+
+/* Pseudo Elements */
+h2::before {
+    content: " ";
+    display: inline-block;
+    width: 5px;
+    height: 20px;
+    background-color: #315b96;
+    margin-right: 10px;
+}
